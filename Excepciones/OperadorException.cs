@@ -1,6 +1,6 @@
 using System;
 
-namespace CalculadoraExcepciones
+namespace calculadora
 {
     public class OperadorException : Exception
     {

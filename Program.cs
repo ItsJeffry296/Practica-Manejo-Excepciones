@@ -1,6 +1,6 @@
 ﻿using System;
 
-namespace CalculadoraExcepciones
+namespace calculadora
 {
     class Program
     {
