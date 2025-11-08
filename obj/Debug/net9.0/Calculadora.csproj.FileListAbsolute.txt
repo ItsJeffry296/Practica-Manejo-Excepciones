@@ -1,0 +1,14 @@
+/Users/jeffry/Calculadora/bin/Debug/net9.0/Calculadora
+/Users/jeffry/Calculadora/bin/Debug/net9.0/Calculadora.deps.json
+/Users/jeffry/Calculadora/bin/Debug/net9.0/Calculadora.runtimeconfig.json
+/Users/jeffry/Calculadora/bin/Debug/net9.0/Calculadora.dll
+/Users/jeffry/Calculadora/bin/Debug/net9.0/Calculadora.pdb
+/Users/jeffry/Calculadora/obj/Debug/net9.0/Calculadora.GeneratedMSBuildEditorConfig.editorconfig
+/Users/jeffry/Calculadora/obj/Debug/net9.0/Calculadora.AssemblyInfoInputs.cache
+/Users/jeffry/Calculadora/obj/Debug/net9.0/Calculadora.AssemblyInfo.cs
+/Users/jeffry/Calculadora/obj/Debug/net9.0/Calculadora.csproj.CoreCompileInputs.cache
+/Users/jeffry/Calculadora/obj/Debug/net9.0/Calculadora.dll
+/Users/jeffry/Calculadora/obj/Debug/net9.0/refint/Calculadora.dll
+/Users/jeffry/Calculadora/obj/Debug/net9.0/Calculadora.pdb
+/Users/jeffry/Calculadora/obj/Debug/net9.0/Calculadora.genruntimeconfig.cache
+/Users/jeffry/Calculadora/obj/Debug/net9.0/ref/Calculadora.dll
